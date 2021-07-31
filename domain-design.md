@@ -1,4 +1,4 @@
-## Note: view this page with mermaid browser plugin
+## Note: view this page with mermaid browser plugin, such as [markdown diagrams](https://microsoftedge.microsoft.com/addons/detail/markdown-diagrams/hceenoomhhdkjjijnmlclkpenkapfihe?hl=zh-CN)
 
 ```mermaid
 classDiagram
