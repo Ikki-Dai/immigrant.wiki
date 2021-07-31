@@ -1,3 +1,5 @@
+## Note: view this page with mermaid browser plugin
+
 ```mermaid
 classDiagram
 
