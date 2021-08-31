@@ -20,6 +20,7 @@ An User is authenticated by below methods
 ## Biometrics
 - Fingerprint 
 - FaceID
+
 all of above follow FIDO protocal
 
 
