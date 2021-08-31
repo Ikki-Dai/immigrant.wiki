@@ -5,3 +5,6 @@ An User is authenticated by below methods
 - E-Mail confirmation
 - Biometrics: Fingerprint | FaceId
 - etc.
+
+
+## Username/Password
