@@ -14,7 +14,8 @@ An User is authenticated by below methods
 - 2FA device, such as google authenticator, MS Authenticator
 
 ## SMS & Email confirmation
-- mobile phone or email address
+- mobile phone 
+- email address
 
 ## Biometrics
 - Fingerprint 
