@@ -8,3 +8,20 @@ An User is authenticated by below methods
 
 
 ## Username/Password
+- subjectStr & credentials
+
+## Hardware token
+- 2FA device, such as google authenticator, MS Authenticator
+
+## SMS & Email confirmation
+- mobile phone or email address
+
+## Biometrics
+- Fingerprint 
+- FaceID
+all of above follow FIDO protocal
+
+
+
+
+
