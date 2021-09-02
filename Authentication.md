@@ -9,12 +9,13 @@ An User is authenticated by below methods
 
 ## subject
 - The username is a representation of the subject, and **phone** or **email** also can on behalf of a subject.
-- **phone** or **email** can be unique easily and be remembered
+- **phone** or **email** can be unique and remembered easily.
 
 subject often be authenticated by below methods
 
 ## Username/Password
 - password is a secret key in human's brain, but people often forget it.
+- The flow of retrieving the password is complicated.
   
 
 ## Hardware token
