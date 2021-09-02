@@ -3,10 +3,10 @@
 ```mermaid
 classDiagram
 
-subject_credentials <-- account_pool: N-1
-subject_profile <-- subject_credentials : 1-1
+subject<-- account_pool: N-1
+subject_profile <-- subject: 1-1
 
-subject_credentials <-- client_app: 1-N
+subject<-- client_app: 1-N
 
 customer --> account_pool: 1-N
 
@@ -27,6 +27,7 @@ class subject {
   registerWithAppIdAndSecret()
 }
 subject --> credentials: 1-N
+
 class credentials {
   String password_credential
   String fido2_credential
