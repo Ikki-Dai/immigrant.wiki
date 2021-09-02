@@ -16,22 +16,28 @@ class customer {
   int[] pool_ids
 }
 
-class subject_credentials {
+class subject {
   bigint uid
   String phone
   String email
-  String password_credential
-  String fido2_credential
-  String TFA_credential
   int status
   +signup_time
   +update_time
+
+  registerWithAppIdAndSecret()
+}
+subject --> credentials: 1-N
+class credentials {
+  String password_credential
+  String fido2_credential
+  String TFA_credential
   auth_by_password()
   auth_by_fido()
   auth_by_auth()
   auth_by_TFA()
-  registerWithAppIdAndSecret()
 }
+
+
 
 class account_pool {
   int id
