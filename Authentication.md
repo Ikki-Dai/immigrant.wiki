@@ -16,20 +16,26 @@ subject often be authenticated by below methods
 ## Username/Password
 - password is a secret key in human's brain, but people often forget it.
 - The flow of retrieving the password is complicated.
+- password need complex enough to secure.
   
 
 ## Hardware token
-- 2FA device, such as google authenticator, MS Authenticator
+- 2FA device, such as 'google authenticator', 'MS Authenticator'
+- hash algorithm based to ensure same value at same time
+- dynamic token and changed in 30
 
 ## SMS & Email confirmation
 - mobile phone 
 - email address
+- dynamic token transport by channal
 
 ## Biometrics
 - Fingerprint 
 - FaceID
+- not easy to steal
+- hardware based, Cryptographic algorithms based
+- communitcate by FIDO protocal
 
-all of above follow FIDO protocal
 
 
 
