@@ -23,8 +23,8 @@ class subject {
   int status
   +signup_time
   +update_time
-
-  registerWithAppIdAndSecret()
+  register()
+  update()
 }
 subject --> credentials: 1-N
 
