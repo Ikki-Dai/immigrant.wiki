@@ -29,9 +29,11 @@ class subject {
 subject --> credentials: 1-N
 
 class credentials {
-  String password_credential
-  String fido2_credential
-  String TFA_credential
+  long uid
+  String authStr
+  String type
+  String identifier
+  String alias
   auth_by_password()
   auth_by_fido()
   auth_by_auth()
