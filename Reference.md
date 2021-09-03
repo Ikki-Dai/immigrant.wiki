@@ -1,0 +1,17 @@
+## Standard & Protocal
+- Connect2Id
+  - https://connect2id.com/
+- JWT
+  - https://connect2id.com/products/nimbus-jose-jwt
+  - https://jwt.io/
+- OAuth2
+  - https://oauth.net/
+
+## Framework & library
+- [SpringSecurity](https://docs.spring.io/spring-security/site/docs/current/reference/html5/)
+
+## Product
+- [Auth0](https://auth0.com/)
+- [keycloak](https://www.keycloak.org/)
+- [authing](https://www.authing.cn/)
+- [okta](https://www.okta.com/)
