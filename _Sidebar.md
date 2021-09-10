@@ -2,4 +2,5 @@
   - [DDD design](https://github.com/Ikki-Dai/immigrant/wiki/domain-design)
   - [Authentication](https://github.com/Ikki-Dai/immigrant/wiki/Authentication)
   - [Authorization](https://github.com/Ikki-Dai/immigrant/wiki/Authorization)
+  - [Profiles](https://github.com/Ikki-Dai/immigrant/wiki/Profiles)
 - [Reference](https://github.com/Ikki-Dai/immigrant/wiki/Reference)
