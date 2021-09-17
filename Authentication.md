@@ -21,7 +21,7 @@ subject often be authenticated by below methods
   
 
 ## Hardware token
-- 2FA device, such as 'google authenticator', 'MS Authenticator'
+- 2FA device, such as 'Google authenticator', 'MS Authenticator'
 - hash algorithm based to ensure same value at same time
 - dynamic token and changed in 30
 
