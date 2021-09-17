@@ -10,7 +10,7 @@ An User is authenticated by below methods
 ## Subject
 - The username is a representation of the subject, and **phone** or **email** also can on behalf of a subject.
 - **phone** or **email** can be unique and remembered easily.
-- Sometimes **Subject** may be anonymous, we can identifier it only by **OAuth2** or others channals
+- Sometimes **Subject** may be anonymous, we can not identifier it by **phone** or **email** as usual, just through **OAuth2** or others channals
 
 subject often be authenticated by below methods
 
