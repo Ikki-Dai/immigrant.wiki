@@ -20,3 +20,6 @@ address
   - detail
 
 ICE(In Case Of Emergency)
+  - name
+  - phone 
+  - email
