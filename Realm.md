@@ -1,0 +1,3 @@
+- Realm is an set of subject
+- Realm usually belongs to an organization before
+- Realm usually belongs to a website or a business unit
