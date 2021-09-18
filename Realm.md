@@ -1,3 +1,4 @@
 - Realm is an set of subject
 - Realm usually belongs to an organization before
 - Realm usually belongs to a website or a business unit
+- Businesses, Governments, Educational Institutions, Hospitals – Any and every type of organization can have multiple Realms
