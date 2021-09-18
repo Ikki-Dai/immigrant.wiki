@@ -3,4 +3,5 @@
   - [Authentication](https://github.com/Ikki-Dai/immigrant/wiki/Authentication)
   - [Authorization](https://github.com/Ikki-Dai/immigrant/wiki/Authorization)
   - [Profiles](https://github.com/Ikki-Dai/immigrant/wiki/Profiles)
+  - [Realm](https://github.com/Ikki-Dai/immigrant/wiki/Realm)
 - [Reference](https://github.com/Ikki-Dai/immigrant/wiki/Reference)
