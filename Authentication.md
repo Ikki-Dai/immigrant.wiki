@@ -21,21 +21,22 @@ subject often be authenticated by below methods
   
 
 ## Hardware token
-- 2FA device, such as 'Google authenticator', 'MS Authenticator'
+- 2FA device, such as 'Google Authenticator', 'MS Authenticator'
 - hash algorithm based to ensure same value at same time
 - dynamic token and changed in 30
 
-## SMS & Email confirmation
+## Channel confirmation
 - mobile phone 
 - email address
-- dynamic token transport by channal
+- QR code 
+- dynamic token transport by channel 
 
 ## Biometrics
 - Fingerprint 
-- FaceID
+- Face ID
 - not easy to steal
 - hardware based, Cryptographic algorithms based
-- communitcate by FIDO protocal
+- exchange by FIDO protocol
 
 
 
