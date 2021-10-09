@@ -12,4 +12,4 @@ need appid to known which realm
  - realm
 
 
-An **Issuer** can issue token to different Audience, but an Audience only belongs to only one Issuer
+An **Issuer** can issue token to different **Audience**, but an **Audience** only belongs to only one **Issuer**
