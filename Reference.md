@@ -15,3 +15,4 @@
 - [keycloak](https://www.keycloak.org/)
 - [authing](https://www.authing.cn/)
 - [okta](https://www.okta.com/)
+- [syncope](http://syncope.apache.org/)
