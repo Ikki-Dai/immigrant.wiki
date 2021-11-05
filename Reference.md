@@ -10,6 +10,9 @@
 ## Framework & library
 - [SpringSecurity](https://docs.spring.io/spring-security/site/docs/current/reference/html5/)
 
+## Concept
+- [Zero Trust](https://www.microsoft.com/zh-cn/security/business/zero-trust)
+
 ## Product
 - [Auth0](https://auth0.com/)
 - [keycloak](https://www.keycloak.org/)
