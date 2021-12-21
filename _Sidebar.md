@@ -1,6 +1,7 @@
 - [Introduction](https://github.com/Ikki-Dai/immigrant/wiki/Introduction)
   - [DDD design](https://github.com/Ikki-Dai/immigrant/wiki/domain-design)
   - [Authentication](https://github.com/Ikki-Dai/immigrant/wiki/Authentication)
+    - [Subject](https://github.com/Ikki-Dai/immigrant/wiki/Subject)
   - [Authorization](https://github.com/Ikki-Dai/immigrant/wiki/Authorization)
   - [Profiles](https://github.com/Ikki-Dai/immigrant/wiki/Profiles)
   - [Realm](https://github.com/Ikki-Dai/immigrant/wiki/Realm)
