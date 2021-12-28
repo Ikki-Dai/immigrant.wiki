@@ -1,4 +1,6 @@
 ## Standard & Protocal
+- OIDC
+  - https://openid.net/
 - Connect2Id
   - https://connect2id.com/
 - JWT
