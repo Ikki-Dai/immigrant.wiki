@@ -1,1 +1,1 @@
-Session is a bility that the Server knows who you are
+Session is an ability that the Server knows who you are
