@@ -3,6 +3,7 @@
   - [Authentication](https://github.com/Ikki-Dai/immigrant/wiki/Authentication)
     - [Subject](https://github.com/Ikki-Dai/immigrant/wiki/Subject)
   - [Authorization](https://github.com/Ikki-Dai/immigrant/wiki/Authorization)
+    - [OAuth2](https://github.com/Ikki-Dai/immigrant/wiki/OAuth2)
   - [Profiles](https://github.com/Ikki-Dai/immigrant/wiki/Profiles)
   - [Realm](https://github.com/Ikki-Dai/immigrant/wiki/Realm)
 - [Reference](https://github.com/Ikki-Dai/immigrant/wiki/Reference)
